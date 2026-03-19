@@ -3,7 +3,12 @@
 ## Project Overview
 This project aims to analyze user behavior on various online learning platforms (like Coursera, Udemy, edX, etc.) and predict the **Course Completion Rate** based on demographic and behavioral factors. By leveraging Machine Learning, we can identify key drivers that influence student success and satisfaction in digital education.
 
-![Dashboard Preview](image/download%20(2).png)
+### 📊 Analysis Dashboards
+
+| Visual 1 | Visual 2 |
+| :---: | :---: |
+| ![Dashboard 1](image/download.png) | ![Dashboard 2](image/download%20(1).png) |
+| ![Dashboard 3](image/download%20(2).png) | ![Dashboard 4](image/download%20(3).png) |
 
 ## Key Features
 - **Data Exploration**: Comprehensive analysis of student roles, age groups, and preferred learning devices.
